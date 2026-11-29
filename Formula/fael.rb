@@ -1,25 +1,25 @@
 class Fael < Formula
   desc "fael CLI — the repo's work ledger, handed to each agent at the file or chunk it works on"
   homepage "https://github.com/zecalis/fael"
-  version "0.122.0"
+  version "0.123.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zecalis/fael/releases/download/v0.122.0/fael-aarch64-apple-darwin.tar.xz"
-      sha256 "38e0c839388cd74bd1a31c0dbee5b99fa08897e19029482dc97ca98c02dd263a"
+      url "https://github.com/zecalis/fael/releases/download/v0.123.0/fael-aarch64-apple-darwin.tar.xz"
+      sha256 "ea55ff804da1df4bf1bcf16a86b3ba45c387acdb1db62db6703920677965879d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zecalis/fael/releases/download/v0.122.0/fael-x86_64-apple-darwin.tar.xz"
-      sha256 "efad9237fc1f11bcff421e11a89cc0b81cf3e64176142d0edf2b4dc81abc6bd4"
+      url "https://github.com/zecalis/fael/releases/download/v0.123.0/fael-x86_64-apple-darwin.tar.xz"
+      sha256 "a103d83741ab4e384017cec9c6dbd5299f1083b87c38f6cb960a4f74cee99b26"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/zecalis/fael/releases/download/v0.122.0/fael-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d9b0f5be09362a6703bc175e62d8836bce52a987c340b70e8327b728ca362913"
+      url "https://github.com/zecalis/fael/releases/download/v0.123.0/fael-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "45f09c46ee875867eca51e07b982e5c758d1e97723e6b24560282eefdfe3aa3f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zecalis/fael/releases/download/v0.122.0/fael-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d8ffbce6155bd11b9b573152b09ad25b1b69defc57d4eb5beeaa1f1865ec4628"
+      url "https://github.com/zecalis/fael/releases/download/v0.123.0/fael-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1f791c6ac6f4d97e196b20d833affa206dbea395e816250eff7c59f898ed5ae3"
     end
   end
   license "MIT"
